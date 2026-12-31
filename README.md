@@ -207,6 +207,14 @@ Open your browser at: **[http://localhost:5173](http://localhost:5173)**
 
 ---
 
+## 👨‍💻 Author
+
+**Sahil Chauhan**
+* Website: [sahilchauhan.dev](https://www.sahilchauhan.dev)
+* GitHub: [@SahilRajput2266](https://github.com/SahilRajput2266)
+
+---
+
 ## 📄 License & Disclaimer
 
 This project is licensed under the **MIT License**.
